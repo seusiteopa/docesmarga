@@ -1,0 +1,28 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Doces da Marga | Bolos e Sobremesas</title>
+<meta name="description" content="Conheça o cardápio da Doces da Marga e faça sua encomenda pelo WhatsApp.">
+<meta property="og:title" content="Doces da Marga | Bolos e Sobremesas">
+<meta property="og:description" content="Conheça o cardápio da Doces da Marga e faça sua encomenda pelo WhatsApp.">
+<meta property="og:image" content="https://docesmarga.netlify.app/img/og-1200x630.jpg?v=2">
+<meta property="og:url" content="https://docesmarga.netlify.app/"><meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Doces da Marga | Bolos e Sobremesas">
+<meta name="twitter:description" content="Conheça o cardápio da Doces da Marga e faça sua encomenda pelo WhatsApp.">
+<meta name="twitter:image" content="https://docesmarga.netlify.app/img/og-1200x630.jpg?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css"></head><body>
+<header><a class="marca" href="#inicio">Doces da Marga</a><button data-abrir aria-label="Abrir carrinho">🛒 <b class="cont">0</b></button><nav id="nav" aria-label="Categorias"></nav></header>
+<main id="inicio">
+<section class="hero"><img src="img/07-banner-promocional.webp" alt="Mesa com bolos, tortas, mousses e sobremesas" width="1600" height="533" fetchpriority="high">
+<div><h1>Doces feitos para adoçar seu dia.</h1><p>Carinho, sabor e qualidade em cada detalhe.</p><a class="btn" href="#cardapio">CONHEÇA NOSSO CARDÁPIO</a></div></section>
+<section class="sobre"><h2>Nossa confeitaria</h2><p>Bolos, mousses, tortas e sobremesas para os seus momentos. Escolha seus doces, monte o carrinho e envie a encomenda pelo WhatsApp.</p></section>
+<div id="cardapio"></div></main>
+<footer><h2>Doces da Marga</h2><p>WhatsApp: +55 19 98248-8823</p><a class="btn" href="https://wa.me/5519982488823" target="_blank" rel="noopener">Fazer encomenda</a> <button class="btn" id="share">Compartilhar</button></footer>
+<button class="flutua" data-abrir>Ver carrinho (<span class="cont">0</span>) <span class="tot"></span></button>
+<dialog id="carrinho" aria-label="Carrinho"><button class="x" data-fechar aria-label="Fechar">✕</button><h2>Seu carrinho</h2><ul id="itens"></ul><p class="total">Total: <span class="tot"></span></p>
+<button class="btn" id="finalizar">Finalizar encomenda</button> <button class="link" data-fechar>Continuar comprando</button></dialog>
+<dialog id="dados" aria-label="Dados do pedido"><button class="x" data-fechar aria-label="Fechar">✕</button><h2>Seus dados</h2><form id="form"><label>Seu nome<input name="nome" required maxlength="60" autocomplete="name"></label><label>Observações (opcional)<textarea name="obs" maxlength="500" rows="3"></textarea></label>
+<button class="btn">Enviar pelo WhatsApp</button><p>A encomenda só vale após a confirmação da confeitaria.</p><a id="reserva" target="_blank" rel="noopener" hidden>Não abriu? Toque aqui.</a></form></dialog>
+<p id="aviso" role="status"></p>
+<script src="produtos.js"></script><script src="app.js"></script></body></html>
