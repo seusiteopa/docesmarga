@@ -1,6 +1,6 @@
 # Doces da Marga
 
-Site publicado em https://docesmarga.netlify.app/ (deploy automático do Netlify a partir deste repositório, branch `main`).
+Site publicado em https://docesdamarga.netlify.app/ (deploy automático do Netlify a partir deste repositório, branch `main`).
 
 - `index.html`, `estilo.css`, `app.js`, `produtos.js` — página única com cardápio por categoria, carrinho e encomenda pelo WhatsApp (19) 98248-8823.
 - Cardápio atualizado em 2026-12-20: bolos de pote (2 por R$ 25), mousses, bolos simples, bolos caseiros, trufas, pudim e tortas.
