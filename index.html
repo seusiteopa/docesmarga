@@ -1,30 +1,146 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Doces da Marga | Bolos e Sobremesas</title>
-<meta name="description" content="Conheça o cardápio da Doces da Marga e faça sua encomenda pelo WhatsApp.">
-<meta property="og:title" content="Doces da Marga | Bolos e Sobremesas">
-<meta property="og:description" content="Conheça o cardápio da Doces da Marga e faça sua encomenda pelo WhatsApp.">
-<meta property="og:site_name" content="Doces da Marga"><meta property="og:locale" content="pt_BR">
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doces da Marga | Bolos de Pote, Mousses, Trufas e Tortas</title>
+<meta name="description" content="Cardápio da Doces da Marga: bolos de pote (2 por R$ 25), mousses, bolos caseiros, trufas, pudim e tortas. Monte seu carrinho e faça a encomenda pelo WhatsApp (19) 98248-8823.">
+<link rel="canonical" href="https://docesmarga.netlify.app/">
+<meta name="theme-color" content="#fdf3e7">
+
+<!-- Compartilhamento (WhatsApp, Facebook, Instagram) -->
+<meta property="og:title" content="Doces da Marga | Bolos de Pote, Mousses e Trufas">
+<meta property="og:description" content="Bolos de pote, mousses, bolos caseiros, trufas, pudim e tortas artesanais. Veja o cardápio e faça sua encomenda pelo WhatsApp.">
+<meta property="og:site_name" content="Doces da Marga">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://docesmarga.netlify.app/">
 <meta property="og:image" content="https://docesmarga.netlify.app/img/og-marga.jpg">
-<meta property="og:image:secure_url" content="https://docesmarga.netlify.app/img/og-marga.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Doces da Marga: bolos, tortas e sobremesas">
-<meta property="og:url" content="https://docesmarga.netlify.app/"><meta property="og:type" content="website">
+<meta property="og:image:secure_url" content="https://docesmarga.netlify.app/img/og-marga.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Doces da Marga: bolos de pote, mousses, trufas e tortas artesanais">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Doces da Marga | Bolos e Sobremesas">
-<meta name="twitter:description" content="Conheça o cardápio da Doces da Marga e faça sua encomenda pelo WhatsApp.">
+<meta name="twitter:title" content="Doces da Marga | Bolos de Pote, Mousses e Trufas">
+<meta name="twitter:description" content="Bolos de pote, mousses, bolos caseiros, trufas, pudim e tortas artesanais. Faça sua encomenda pelo WhatsApp.">
 <meta name="twitter:image" content="https://docesmarga.netlify.app/img/og-marga.jpg">
-<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css"></head><body>
-<header><a class="marca" href="#inicio">Doces da Marga</a><button data-abrir aria-label="Abrir carrinho">🛒 <b class="cont">0</b></button><nav id="nav" aria-label="Categorias"></nav></header>
+
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,800&family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+
+<!-- Google Analytics — propriedade "Doces da Marga" na conta Vecorion -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0VY4XJC3YP"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-0VY4XJC3YP');
+</script>
+</head>
+<body>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="Doces da Marga — voltar ao início">
+    <span class="marca-icone" aria-hidden="true">🧁</span>
+    <span>Doces <em>da Marga</em></span>
+  </a>
+  <nav id="nav" aria-label="Categorias do cardápio"></nav>
+  <button class="btn-carrinho-topo" data-abrir aria-label="Abrir carrinho">
+    🛒 <span class="cont" aria-label="itens no carrinho">0</span>
+  </button>
+</header>
+
 <main id="inicio">
-<section class="hero"><img src="img/07-banner-promocional.webp" alt="Mesa com bolos, tortas, mousses e sobremesas" width="1600" height="533" fetchpriority="high">
-<div><h1>Doces feitos para adoçar seu dia.</h1><p>Carinho, sabor e qualidade em cada detalhe.</p><a class="btn" href="#cardapio">CONHEÇA NOSSO CARDÁPIO</a></div></section>
-<section class="sobre"><h2>Nossa confeitaria</h2><p>Bolos, mousses, tortas e sobremesas para os seus momentos. Escolha seus doces, monte o carrinho e envie a encomenda pelo WhatsApp.</p></section>
-<div id="cardapio"></div></main>
-<footer><h2>Doces da Marga</h2><p>WhatsApp: +55 19 98248-8823</p><a class="btn" href="https://wa.me/5519982488823" target="_blank" rel="noopener">Fazer encomenda</a> <button class="btn" id="share">Compartilhar</button></footer>
-<button class="flutua" data-abrir>Ver carrinho (<span class="cont">0</span>) <span class="tot"></span></button>
-<dialog id="carrinho" aria-label="Carrinho"><button class="x" data-fechar aria-label="Fechar">✕</button><h2>Seu carrinho</h2><ul id="itens"></ul><p class="total">Total: <span class="tot"></span></p>
-<button class="btn" id="finalizar">Finalizar encomenda</button> <button class="link" data-fechar>Continuar comprando</button></dialog>
-<dialog id="dados" aria-label="Dados do pedido"><button class="x" data-fechar aria-label="Fechar">✕</button><h2>Seus dados</h2><form id="form"><label>Seu nome<input name="nome" required maxlength="60" autocomplete="name"></label><label>Observações (opcional)<textarea name="obs" maxlength="500" rows="3"></textarea></label>
-<button class="btn">Enviar pelo WhatsApp</button><p>A encomenda só vale após a confirmação da confeitaria.</p><a id="reserva" target="_blank" rel="noopener" hidden>Não abriu? Toque aqui.</a></form></dialog>
-<p id="aviso" role="status"></p>
-<script src="produtos.js"></script><script src="app.js"></script></body></html>
+
+  <section class="hero">
+    <div class="hero-foto" aria-hidden="true">
+      <img src="img/hero.jpg" alt="" fetchpriority="high">
+    </div>
+    <div class="hero-texto reveal">
+      <p class="selo">Confeitaria artesanal</p>
+      <h1>Doces feitos para adoçar o seu dia.</h1>
+      <p class="hero-sub">Bolos de pote, mousses, trufas, pudim e tortas com carinho, sabor e qualidade em cada detalhe. Escolha no cardápio e encomende pelo WhatsApp.</p>
+      <div class="hero-acoes">
+        <a class="btn btn-principal" href="#cardapio">Ver o cardápio</a>
+        <a class="btn btn-whats" href="https://wa.me/5519982488823?text=Ol%C3%A1!%20Quero%20fazer%20uma%20encomenda%20na%20Doces%20da%20Marga." target="_blank" rel="noopener" data-whats>Pedir pelo WhatsApp</a>
+      </div>
+    </div>
+    <svg class="hero-onda" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0,55 C240,95 480,10 720,45 C960,80 1200,15 1440,55 L1440,90 L0,90 Z"></path></svg>
+  </section>
+
+  <section class="passos reveal" aria-label="Como encomendar">
+    <div class="passo"><span>1</span><h2>Escolha os doces</h2><p>Navegue pelas categorias e adicione ao carrinho.</p></div>
+    <div class="passo"><span>2</span><h2>Confira o carrinho</h2><p>Ajuste as quantidades e veja o total na hora.</p></div>
+    <div class="passo"><span>3</span><h2>Envie pelo WhatsApp</h2><p>A encomenda chega formatada, é só aguardar a confirmação.</p></div>
+  </section>
+
+  <section class="vitrine reveal" aria-label="Um pouquinho da vitrine">
+    <div class="vitrine-texto">
+      <p class="selo">Da nossa vitrine</p>
+      <h2>Feito à mão, um de cada vez</h2>
+      <p>Cada bolo, mousse e trufa sai da cozinha da Marga com o mesmo cuidado de receita de família. Dê uma espiada e monte sua encomenda.</p>
+      <a class="btn btn-principal" href="#cardapio">Montar minha encomenda</a>
+    </div>
+    <figure class="vitrine-video">
+      <video src="img/vitrine.mp4" poster="img/hero.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo com bolos de pote, mousses, trufas, pudim e tortas da Doces da Marga"></video>
+    </figure>
+  </section>
+
+  <div id="cardapio" aria-label="Cardápio"></div>
+
+  <section class="chamada reveal">
+    <h2>Bateu a vontade?</h2>
+    <p>Chama no WhatsApp <strong>(19) 98248-8823</strong>, conta o que você quer e faça sua encomenda.</p>
+    <a class="btn btn-whats btn-grande" href="https://wa.me/5519982488823?text=Ol%C3%A1!%20Quero%20fazer%20uma%20encomenda%20na%20Doces%20da%20Marga." target="_blank" rel="noopener" data-whats>💬 Fazer encomenda no WhatsApp</a>
+  </section>
+
+</main>
+
+<footer>
+  <p class="rodape-marca">Doces <em>da Marga</em></p>
+  <p>Bolos de pote, mousses, bolos caseiros, trufas, pudim e tortas artesanais.</p>
+  <p>WhatsApp: <a href="https://wa.me/5519982488823" target="_blank" rel="noopener" data-whats>(19) 98248-8823</a></p>
+  <button class="btn btn-claro" id="share">Compartilhar o cardápio</button>
+  <p class="rodape-nota">A encomenda só vale após a confirmação da confeitaria pelo WhatsApp. Imagens ilustrativas, recriadas a partir de fotos reais dos produtos.</p>
+</footer>
+
+<button class="flutua" data-abrir aria-label="Ver carrinho">
+  🛒 Ver carrinho (<span class="cont">0</span>) · <span class="tot">R$ 0,00</span>
+</button>
+<a class="flutua-whats" href="https://wa.me/5519982488823?text=Ol%C3%A1!%20Quero%20fazer%20uma%20encomenda%20na%20Doces%20da%20Marga." target="_blank" rel="noopener" data-whats aria-label="Chamar no WhatsApp">💬</a>
+
+<dialog id="carrinho" aria-label="Seu carrinho">
+  <button class="x" data-fechar aria-label="Fechar carrinho">✕</button>
+  <h2>Seu carrinho 🧺</h2>
+  <ul id="itens"></ul>
+  <p class="total">Total: <span class="tot">R$ 0,00</span></p>
+  <button class="btn btn-principal btn-grande" id="finalizar">Finalizar encomenda</button>
+  <button class="link" data-fechar>Continuar escolhendo</button>
+</dialog>
+
+<dialog id="dados" aria-label="Seus dados para a encomenda">
+  <button class="x" data-fechar aria-label="Fechar">✕</button>
+  <h2>Quase lá! 🎂</h2>
+  <form id="form">
+    <label>Seu nome
+      <input name="nome" required maxlength="60" autocomplete="name" placeholder="Como podemos te chamar?">
+    </label>
+    <label>Observações (opcional)
+      <textarea name="obs" maxlength="500" rows="3" placeholder="Ex.: pra sábado, sem morango, escrever 'Parabéns'..."></textarea>
+    </label>
+    <button class="btn btn-whats btn-grande">Enviar encomenda pelo WhatsApp</button>
+    <p class="nota-form">A encomenda só vale após a confirmação da confeitaria.</p>
+    <a id="reserva" target="_blank" rel="noopener" hidden>Não abriu? Toque aqui para enviar.</a>
+  </form>
+</dialog>
+
+<p id="aviso" role="status" aria-live="polite"></p>
+
+<script src="produtos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

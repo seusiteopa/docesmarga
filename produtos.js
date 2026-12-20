@@ -1,19 +1,34 @@
-// Edite aqui: nome, preço, categoria, imagem e disponibilidade (disponivel: false desativa o botão).
+// Catálogo Doces da Marga — atualizado em 2026-12-20 conforme a Marga.
+// disponivel: false desativa o botão de adicionar.
 const CATEGORIAS = [
- {id:"pote",nome:"Bolos de pote",img:"01-bolos-de-pote"},
- {id:"mousses",nome:"Mousses",img:"02-mousses"},
- {id:"sobremesas",nome:"Sobremesas",img:"03-sobremesas"},
- {id:"simples",nome:"Bolos simples",img:"04-bolos-simples"},
- {id:"especiais",nome:"Bolos especiais",img:"05-bolos-especiais"},
- {id:"tortas",nome:"Tortas",img:"06-tortas"}
+  { id: "pote",     nome: "Bolos de pote",  img: "01-bolos-de-pote",  desc: "No pote, pra comer de colher. PROMOÇÃO: 1 por R$ 15,00 · 2 por R$ 25,00 (o desconto entra sozinho no carrinho)." },
+  { id: "mousses",  nome: "Mousses",        img: "02-mousses",        desc: "Leves, geladinhos e cremosos. Sabores: limão, abacaxi, morango e ninho." },
+  { id: "simples",  nome: "Bolos simples",  img: "03-bolos-simples",  desc: "Bolo caseiro sem recheio, perfeito pro café da tarde: fubá, coco, cenoura e milho." },
+  { id: "caseiros", nome: "Bolos caseiros", img: "04-bolos-caseiros", desc: "Os queridinhos da casa: chocolate, fubá cremoso e fubá com goiabada." },
+  { id: "trufas",   nome: "Trufas",         img: "05-trufas",         desc: "Trufa caseira enrolada no papel colorido: abacaxi com coco ou brigadeiro." },
+  { id: "pudim",    nome: "Pudim",          img: "06-pudim",          desc: "Pudim caseiro douradinho, feito na forma, do jeitinho de sempre." },
+  { id: "tortas",   nome: "Tortas",         img: "07-tortas",         desc: "Tortas de frutas fresquinhas: limão, maracujá, morango e abacaxi." }
 ];
+
 // [id, categoria, nome no cardápio, preço, nome no pedido, sabores]
 const PRODUTOS = [
- ["pg","pote","Grande",25,"Bolo de pote grande"],["pp","pote","Pequeno",15,"Bolo de pote pequeno"],
- ["mf","mousses","Tamanho família",50,"Mousse tamanho família"],["mg","mousses","Grande",25,"Mousse grande"],["mp","mousses","Pequeno",15,"Mousse pequeno"],
- ["pave","sobremesas","Pavê de 1 litro",50],["banoffee","sobremesas","Banoffee de 1 litro",50],["pudim","sobremesas","Pudim",50],
- ["trufado","sobremesas","Trufado",60,"Trufado",["Maracujá","Morango","Chocolate"]],
- ["sfuba","simples","Fubá",25,"Bolo de fubá"],["scoco","simples","Coco",25,"Bolo de coco"],["sform","simples","Formigueiro",25,"Bolo formigueiro"],
- ["egoiaba","especiais","Fubá com goiabada",30,"Bolo de fubá com goiabada"],["echoc","especiais","Chocolate",30,"Bolo de chocolate"],["ebrig","especiais","Brigadeiro",30,"Bolo de brigadeiro"],["ecrem","especiais","Fubá cremoso",30,"Bolo de fubá cremoso"],["bolodim","especiais","Bolodim (bolo com pudim)",40,"Bolodim (bolo com pudim)"],
- ["tlim","tortas","Limão",35,"Torta de limão"],["tmar","tortas","Maracujá",35,"Torta de maracujá"],["tmor","tortas","Morango",35,"Torta de morango"],["taba","tortas","Abacaxi",35,"Torta de abacaxi"]
-].map(([id,categoria,nome,preco,pedido,sabores])=>({id,categoria,nome,preco,pedido:pedido||nome,sabores,disponivel:true}));
+  ["pote", "pote", "Bolo de pote", 15, "Bolo de pote",
+    ["Morango", "Sensação (morango com chocolate)", "Abacaxi com coco", "Maracujá"]],
+  ["mp", "mousses", "Pequeno", 15, "Mousse pequeno", ["Limão", "Abacaxi", "Morango", "Ninho"]],
+  ["mg", "mousses", "Grande", 25, "Mousse grande", ["Limão", "Abacaxi", "Morango", "Ninho"]],
+  ["mf", "mousses", "Tamanho família", 50, "Mousse tamanho família", ["Limão", "Abacaxi", "Morango", "Ninho"]],
+  ["sfuba", "simples", "Fubá", 25, "Bolo simples de fubá"],
+  ["scoco", "simples", "Coco", 25, "Bolo simples de coco"],
+  ["scenoura", "simples", "Cenoura", 25, "Bolo simples de cenoura"],
+  ["smilho", "simples", "Milho", 25, "Bolo simples de milho"],
+  ["cchoc", "caseiros", "Chocolate", 30, "Bolo de chocolate"],
+  ["ccrem", "caseiros", "Fubá cremoso", 30, "Bolo de fubá cremoso"],
+  ["cgoiaba", "caseiros", "Fubá com goiabada", 30, "Bolo de fubá com goiabada"],
+  ["trufa", "trufas", "Trufa", 3, "Trufa", ["Abacaxi com coco", "Brigadeiro"]],
+  ["pudim", "pudim", "Pudim", 50, "Pudim"],
+  ["tlim", "tortas", "Limão", 35, "Torta de limão"],
+  ["tmar", "tortas", "Maracujá", 35, "Torta de maracujá"],
+  ["tmor", "tortas", "Morango", 35, "Torta de morango"],
+  ["taba", "tortas", "Abacaxi", 35, "Torta de abacaxi"]
+].map(([id, categoria, nome, preco, pedido, sabores]) =>
+  ({ id, categoria, nome, preco, pedido: pedido || nome, sabores, disponivel: true }));
